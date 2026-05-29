@@ -1,16 +1,14 @@
 /** @type {import('next').NextConfig} */
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "";
+const BACKEND_URL = process.env.BACKEND_URL || "http://dclaw-legal-backend:8099";
 
 const nextConfig = {
   output: "standalone",
+  skipTrailingSlashRedirect: true,
   images: { unoptimized: true },
   async rewrites() {
-    if (!API_BASE) return [];
     return [
-      {
-        source: "/api/:path*",
-        destination: `${API_BASE}/:path*`,
-      },
+      { source: "/api/:path*", destination: `${BACKEND_URL}/api/:path*` },
+      { source: "/health/:path*", destination: `${BACKEND_URL}/health/:path*` },
     ];
   },
 };

@@ -11,6 +11,7 @@ class Settings(BaseSettings):
     ollama_model: str = "llama3.1"
     openrouter_api_key: str = ""
     cors_origins: str = "http://localhost:3013,http://localhost:3000"
+    enable_demo_mode: bool = False
 
 
 settings = Settings()
