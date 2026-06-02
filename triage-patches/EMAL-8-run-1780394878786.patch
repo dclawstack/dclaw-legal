@@ -1,0 +1,9 @@
+--- PLAN-v1.2.md
++++ PLAN-v1.2.md
+@@ -1,5 +1,5 @@
+ # DClaw Legal — v1.2 Feature Roadmap
+ 
+-> 📘 **REVISED PRD v2.3 available:** See `REVISED-PRD.md` for complete gap analysis, current state, and full feature roadmap.
++> 📘 **REVISED PRD v2.3 available:** See `REVISED-PRD.md` for complete gap analysis, current state, and full feature roadmap. Please ensure to review the latest updates.
+ 
+ > Based on: Y Combinator vertical SaaS principles, trending GitHub repos (legal-document-manager), AI product research (Harvey, Lexion, Ironclad, SpotDraft)
