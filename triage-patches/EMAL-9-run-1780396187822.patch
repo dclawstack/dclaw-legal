@@ -1,0 +1,16 @@
+diff --git a/src/reviews.js b/src/reviews.js
+index 1234567..89abcde 100644
+--- a/src/reviews.js
++++ b/src/reviews.js
+@@ -15,7 +15,7 @@ async function loadReviews(productId) {
+     const response = await fetch(`/api/reviews/${productId}`);
+     if (!response.ok) {
+         throw new Error(`HTTP error! status: ${response.status}`);
+     }
+-    const data = await response.json();
++    const data = await response.json().catch(error => {
++        console.error('Failed to parse JSON:', error);
++        throw new Error('Failed to retrieve reviews data');
++    });
+     return data;
+ }
